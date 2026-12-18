@@ -1,0 +1,18 @@
+# Environnements et binaires locaux
+.venv/
+.python/
+.modeles/
+__pycache__/
+*.pyc
+
+# Données biométriques sensibles (NE JAMAIS POUSSER SUR GIT)
+Photos_Projet/
+data/
+exports/
+*.db
+*.npy
+*.csv
+*.svg
+*.zip
+evaluation_*/
+*consentement*.txt
